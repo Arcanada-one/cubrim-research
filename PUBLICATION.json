@@ -38,7 +38,7 @@
     {
       "path": "README.md",
       "language": "en",
-      "sha256": "e22b4f3420df7ccb853259f0b47ba94e13ad1ccf41364fb02cd9c7fc9cd333c2"
+      "sha256": "9b64d9e2b9f48ce46193d49d052a9be036e6a1477dee8e2481169b633fa599c7"
     },
     {
       "path": "RESEARCH-AGENDA.md",
@@ -68,7 +68,7 @@
     {
       "path": "docs/ru/OVERVIEW.md",
       "language": "ru",
-      "sha256": "8254df715207359a3fba4f18774225bda6203b3e824fdc8d6f50dcbf1dbdcac5"
+      "sha256": "7f5fb2bf33782c785c2c3eb376114d5574fefb4c5c5ca72748a5761c7120279b"
     },
     {
       "path": "docs/ru/RESEARCH-AGENDA.md",
@@ -93,7 +93,7 @@
     {
       "path": "docs/zh-CN/OVERVIEW.md",
       "language": "zh-CN",
-      "sha256": "e1e5470d40ab3c5c4cddd6b052a0781b4c445f6f133f2adb1065bd060f21bcb9"
+      "sha256": "efbd2129be1e2dd2f6a01fbd1c764f266fd473305d7d2958cfdf9461f9d221c7"
     },
     {
       "path": "docs/zh-CN/RESEARCH-AGENDA.md",

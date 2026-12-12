@@ -36,7 +36,7 @@ The public product website is [cubrim.com](https://cubrim.com/en/). Published re
 
 Include literature reviews, mathematical questions, reviewed methodology, rights-cleared data descriptions, approved measured summaries and articles. Exclude product code, unreleased implementation details, internal council transcripts, credentials, customer data and private negotiations. Shared science and proprietary implementation have different publication boundaries.
 
-The first edition contains an agenda and methodology; an audited source catalogue and new scientific articles will be added through review. Public availability does not by itself grant an open-source license to Cubrim implementations. Reuse terms for contributed text/data must be explicitly recorded before publication; existing third-party rights are retained.
+The first edition contains an agenda and methodology. The audited source catalogue for agenda question 4, [SOURCE-CATALOGUE-Q4.md](SOURCE-CATALOGUE-Q4.md), lists 13 primary sources on size, speed and memory trade-offs and has no admitted energy source yet. New scientific articles will be added through review. Public availability does not by itself grant an open-source license to Cubrim implementations. Reuse terms for contributed text/data must be explicitly recorded before publication; existing third-party rights are retained.
 
 ## Contact
 
