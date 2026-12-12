@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "Cubrim Research public document set",
-  "publication_date": "2026-11-18",
+  "publication_date": "2026-12-12",
   "default_language": "en",
   "languages": [
     "en",
@@ -18,7 +18,7 @@
     {
       "path": "AGENTS.md",
       "language": "en",
-      "sha256": "43f30f0d0dbd52026c717e08c234e1ab0e9c840fbf406a16e688a21a18239b9c"
+      "sha256": "4e9f59d8e24d9c04c052d902a3a7d56754f49ad4076392466d9d75816319ac0b"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -31,9 +31,14 @@
       "sha256": "dc68b6e087cf15b4499855b5734db48814f8b737d92280346e800f739e11e7c2"
     },
     {
+      "path": "PROJECT-CANON.md",
+      "language": "en",
+      "sha256": "e634c199f8d6e515db20972e2d451ef415dffd3463942956f1e041ce609cb460"
+    },
+    {
       "path": "README.md",
       "language": "en",
-      "sha256": "94cf7177f6713ef6b05be016fb97bd08a1e2dae717b9904ffda1d923675636dc"
+      "sha256": "e22b4f3420df7ccb853259f0b47ba94e13ad1ccf41364fb02cd9c7fc9cd333c2"
     },
     {
       "path": "RESEARCH-AGENDA.md",
@@ -94,6 +99,16 @@
       "path": "docs/zh-CN/ROADMAP.md",
       "language": "zh-CN",
       "sha256": "a8d0824c1b880e3e4abc33f96f4e6b1dde1d3b6cdbae5ecdcb95651809423027"
+    },
+    {
+      "path": "reports/SELF-REPORT.md",
+      "language": "en",
+      "sha256": "b7e4d3854ac54d07b341dc3e9bc42fb7def995b910bd9baa12dd89d5ba860e32"
+    },
+    {
+      "path": "reports/self-report.json",
+      "language": "en",
+      "sha256": "00968496ec65b8a6903f66935f40a8b1e84356a609f638d6ee0782fade9a47e2"
     }
   ]
 }

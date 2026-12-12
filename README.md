@@ -4,6 +4,10 @@ Research questions, evaluation methods and the public development program for **
 
 Cubrim develops compression and address-based storage/transfer as commercial products. This knowledge collection is intended to share selected research and invite scientific discussion without distributing the proprietary engine, backend or platform implementation.
 
+## Project canon
+
+[PROJECT-CANON.md](PROJECT-CANON.md) states the goals, autonomy and reporting contract of this publication program. Latest self-report: [reports/SELF-REPORT.md](reports/SELF-REPORT.md).
+
 ## Read
 
 - [Public roadmap](ROADMAP.md): priorities and expected outcomes across all three products.

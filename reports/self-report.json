@@ -1,0 +1,165 @@
+{
+  "schema": "ProjectSelfReport/v1",
+  "project": "cubrim-research",
+  "canon_revision": "r1",
+  "generated_at": "2026-12-12T10:46:32Z",
+  "commit": "7653318fe37611f8840f64c873161a2326ff9788",
+  "status": "active",
+  "autonomy": {
+    "target_level": "NOT_DECIDED: publication is a reviewed human-and-agent process; no automated publishing",
+    "demonstrated_level": "NOT_MEASURED",
+    "authorized_level_cap": "NOT_DECIDED: owner DEUS-Arcana with Cubrim-Brain",
+    "certificate": null,
+    "certificate_expires_at": null
+  },
+  "goals": [
+    {
+      "id": "R1",
+      "statement": "Publish an audited source catalogue for at least one agenda question",
+      "metric": "source_catalogue_entries",
+      "target": "NOT_DECIDED",
+      "horizon": "NOT_DECIDED; decider: Cubrim-Brain, at the first agenda-question selection",
+      "progress": 0
+    },
+    {
+      "id": "R2",
+      "statement": "Publish the first reviewed result that meets METHODOLOGY.md, including restoration outcome",
+      "metric": "published_results",
+      "target": "NOT_DECIDED",
+      "horizon": "NOT_DECIDED; decider: Cubrim-Brain, at the first agenda-question selection",
+      "progress": 0
+    },
+    {
+      "id": "R3",
+      "statement": "Keep the publication manifest exact: every published file listed with a matching SHA-256",
+      "metric": "manifest_integrity",
+      "target": 100,
+      "horizon": "continuous",
+      "progress": 100
+    }
+  ],
+  "metrics": [
+    {
+      "id": "published_results",
+      "group": "research",
+      "unit": "count",
+      "value": 0,
+      "verdict": "MEASURED",
+      "source": "PUBLICATION.json and repository tree",
+      "measured_at": "2026-12-12T10:46:32Z",
+      "target": "NOT_DECIDED"
+    },
+    {
+      "id": "questions_open",
+      "group": "research",
+      "unit": "count",
+      "value": 6,
+      "verdict": "MEASURED",
+      "source": "RESEARCH-AGENDA.md (six numbered questions)",
+      "measured_at": "2026-12-12T10:46:32Z",
+      "target": null
+    },
+    {
+      "id": "questions_closed",
+      "group": "research",
+      "unit": "count",
+      "value": 0,
+      "verdict": "MEASURED",
+      "source": "RESEARCH-AGENDA.md",
+      "measured_at": "2026-12-12T10:46:32Z",
+      "target": null
+    },
+    {
+      "id": "negative_results",
+      "group": "research",
+      "unit": "count",
+      "value": 0,
+      "verdict": "MEASURED",
+      "source": "repository tree",
+      "measured_at": "2026-12-12T10:46:32Z",
+      "target": null
+    },
+    {
+      "id": "source_catalogue_entries",
+      "group": "research",
+      "unit": "count",
+      "value": 0,
+      "verdict": "MEASURED",
+      "source": "repository tree (no catalogue)",
+      "measured_at": "2026-12-12T10:46:32Z",
+      "target": "NOT_DECIDED"
+    },
+    {
+      "id": "manifest_integrity",
+      "group": "quality",
+      "unit": "%",
+      "value": 100,
+      "verdict": "MEASURED",
+      "source": "PUBLICATION.json in the publishing commit: 19 of 19 listed files match",
+      "measured_at": "2026-12-12T10:46:32Z",
+      "target": 100
+    },
+    {
+      "id": "dependency_alerts",
+      "group": "quality",
+      "unit": "count",
+      "value": 0,
+      "verdict": "MEASURED",
+      "source": "GitHub Dependabot API",
+      "measured_at": "2026-12-12T10:46:32Z",
+      "target": 0
+    },
+    {
+      "id": "deployment_frequency",
+      "group": "delivery",
+      "unit": "deploys",
+      "value": null,
+      "verdict": "N/A",
+      "source": "none",
+      "measured_at": null,
+      "target": null,
+      "reason": "no deployment; publication is the commit"
+    },
+    {
+      "id": "test_pass_state",
+      "group": "reliability",
+      "unit": "state",
+      "value": null,
+      "verdict": "N/A",
+      "source": "none",
+      "measured_at": null,
+      "target": null,
+      "reason": "no CI in this repository"
+    },
+    {
+      "id": "autonomy_share",
+      "group": "autonomy",
+      "unit": "%",
+      "value": null,
+      "verdict": "N/A",
+      "source": "commit history",
+      "measured_at": null,
+      "target": null,
+      "reason": "every publication needs review"
+    },
+    {
+      "id": "cost_monthly",
+      "group": "cost",
+      "unit": "USD",
+      "value": null,
+      "verdict": "N/A",
+      "source": "none",
+      "measured_at": null,
+      "target": null,
+      "reason": "no hosting or paid service"
+    }
+  ],
+  "incidents": [],
+  "not_measured": [
+    "demonstrated autonomy level (no assessment certificate)"
+  ],
+  "links": {
+    "canon": "https://github.com/Arcanada-one/cubrim-research/blob/main/PROJECT-CANON.md",
+    "human_report": "https://github.com/Arcanada-one/cubrim-research/blob/main/reports/SELF-REPORT.md"
+  }
+}

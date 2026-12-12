@@ -2,6 +2,8 @@
 
 This repository is a curated knowledge publication surface, not the source repository for Cubrim products. Read README.md, ROADMAP.md, RESEARCH-AGENDA.md, METHODOLOGY.md and CONTRIBUTING.md before changing it.
 
+Project canon: [PROJECT-CANON.md](PROJECT-CANON.md) — read it before work; goals, autonomy and the reporting contract live there.
+
 ## Scope
 
 Maintain English scientific documentation, primary-source records, approved research reports and the public roadmap. Do not import product implementation, internal council logs, private experiments, customer information, credentials, source archives, build caches or private git history. A content move is a publication decision, not just file organization.
