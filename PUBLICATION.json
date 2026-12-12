@@ -33,7 +33,7 @@
     {
       "path": "PROJECT-CANON.md",
       "language": "en",
-      "sha256": "e634c199f8d6e515db20972e2d451ef415dffd3463942956f1e041ce609cb460"
+      "sha256": "d028cd46643c95299c7a004b8f1359190205ffc1f4a2adedceb8ccc423864ea1"
     },
     {
       "path": "README.md",
@@ -49,6 +49,11 @@
       "path": "ROADMAP.md",
       "language": "en",
       "sha256": "0c45d29c347a114f9fa86a65876aa0217cc5ef42a5bcde58c4a5fe6c5da43ef9"
+    },
+    {
+      "path": "SOURCE-CATALOGUE-Q4.md",
+      "language": "en",
+      "sha256": "afb56b8b17567a59566b14a422b2c6194801e9eb81f2cd5df10a97b426c24e02"
     },
     {
       "path": "docs/ru/CONTRIBUTING.md",
@@ -103,12 +108,12 @@
     {
       "path": "reports/SELF-REPORT.md",
       "language": "en",
-      "sha256": "b7e4d3854ac54d07b341dc3e9bc42fb7def995b910bd9baa12dd89d5ba860e32"
+      "sha256": "f96b1f8bdff8b4918fe98f442c6073f8440d74fba1a600e8b75ad7895f206e64"
     },
     {
       "path": "reports/self-report.json",
       "language": "en",
-      "sha256": "00968496ec65b8a6903f66935f40a8b1e84356a609f638d6ee0782fade9a47e2"
+      "sha256": "41b3e45f60590f9f09c6e93b92da54e32166ab39e1bdd45222869f40eb58af3a"
     }
   ]
 }

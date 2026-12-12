@@ -1,9 +1,9 @@
 {
   "schema": "ProjectSelfReport/v1",
   "project": "cubrim-research",
-  "canon_revision": "r1",
-  "generated_at": "2026-12-12T10:46:32Z",
-  "commit": "7653318fe37611f8840f64c873161a2326ff9788",
+  "canon_revision": "r2",
+  "generated_at": "2026-12-12T16:46:12Z",
+  "commit": "14795abe11b52ab60f47ed7b020b9f7217d41b02",
   "status": "active",
   "autonomy": {
     "target_level": "NOT_DECIDED: publication is a reviewed human-and-agent process; no automated publishing",
@@ -15,18 +15,18 @@
   "goals": [
     {
       "id": "R1",
-      "statement": "Publish an audited source catalogue for at least one agenda question",
+      "statement": "Publish an audited source catalogue for agenda question 4, Practical performance frontiers",
       "metric": "source_catalogue_entries",
-      "target": "NOT_DECIDED",
-      "horizon": "NOT_DECIDED; decider: Cubrim-Brain, at the first agenda-question selection",
-      "progress": 0
+      "target": ">= 12 entries with every Publication-record field",
+      "horizon": "2027-01-31; decided by Cubrim-Brain, 2026-12-12",
+      "progress": 13
     },
     {
       "id": "R2",
       "statement": "Publish the first reviewed result that meets METHODOLOGY.md, including restoration outcome",
       "metric": "published_results",
-      "target": "NOT_DECIDED",
-      "horizon": "NOT_DECIDED; decider: Cubrim-Brain, at the first agenda-question selection",
+      "target": 1,
+      "horizon": "2027-03-31; decided by Cubrim-Brain, 2026-12-12",
       "progress": 0
     },
     {
@@ -46,8 +46,8 @@
       "value": 0,
       "verdict": "MEASURED",
       "source": "PUBLICATION.json and repository tree",
-      "measured_at": "2026-12-12T10:46:32Z",
-      "target": "NOT_DECIDED"
+      "measured_at": "2026-12-12T16:46:12Z",
+      "target": "1 by 2027-03-31"
     },
     {
       "id": "questions_open",
@@ -56,7 +56,7 @@
       "value": 6,
       "verdict": "MEASURED",
       "source": "RESEARCH-AGENDA.md (six numbered questions)",
-      "measured_at": "2026-12-12T10:46:32Z",
+      "measured_at": "2026-12-12T16:46:12Z",
       "target": null
     },
     {
@@ -66,7 +66,7 @@
       "value": 0,
       "verdict": "MEASURED",
       "source": "RESEARCH-AGENDA.md",
-      "measured_at": "2026-12-12T10:46:32Z",
+      "measured_at": "2026-12-12T16:46:12Z",
       "target": null
     },
     {
@@ -76,18 +76,18 @@
       "value": 0,
       "verdict": "MEASURED",
       "source": "repository tree",
-      "measured_at": "2026-12-12T10:46:32Z",
+      "measured_at": "2026-12-12T16:46:12Z",
       "target": null
     },
     {
       "id": "source_catalogue_entries",
       "group": "research",
       "unit": "count",
-      "value": 0,
+      "value": 13,
       "verdict": "MEASURED",
-      "source": "repository tree (no catalogue)",
-      "measured_at": "2026-12-12T10:46:32Z",
-      "target": "NOT_DECIDED"
+      "source": "SOURCE-CATALOGUE-Q4.md (agenda question 4)",
+      "measured_at": "2026-12-12T16:46:12Z",
+      "target": ">= 12 by 2027-01-31"
     },
     {
       "id": "manifest_integrity",
@@ -95,8 +95,8 @@
       "unit": "%",
       "value": 100,
       "verdict": "MEASURED",
-      "source": "PUBLICATION.json in the publishing commit: 19 of 19 listed files match",
-      "measured_at": "2026-12-12T10:46:32Z",
+      "source": "PUBLICATION.json in the publishing commit: 20 of 20 listed files match",
+      "measured_at": "2026-12-12T16:46:12Z",
       "target": 100
     },
     {
@@ -106,7 +106,7 @@
       "value": 0,
       "verdict": "MEASURED",
       "source": "GitHub Dependabot API",
-      "measured_at": "2026-12-12T10:46:32Z",
+      "measured_at": "2026-12-12T16:46:12Z",
       "target": 0
     },
     {
@@ -156,10 +156,12 @@
   ],
   "incidents": [],
   "not_measured": [
-    "demonstrated autonomy level (no assessment certificate)"
+    "demonstrated autonomy level (no assessment certificate)",
+    "energy axis of agenda question 4: no admitted source (gap recorded in SOURCE-CATALOGUE-Q4.md; closed before R2 result selection)"
   ],
   "links": {
     "canon": "https://github.com/Arcanada-one/cubrim-research/blob/main/PROJECT-CANON.md",
-    "human_report": "https://github.com/Arcanada-one/cubrim-research/blob/main/reports/SELF-REPORT.md"
+    "human_report": "https://github.com/Arcanada-one/cubrim-research/blob/main/reports/SELF-REPORT.md",
+    "source_catalogue": "https://github.com/Arcanada-one/cubrim-research/blob/main/SOURCE-CATALOGUE-Q4.md"
   }
 }
